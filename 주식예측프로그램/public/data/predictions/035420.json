@@ -6,7 +6,7 @@
     "market": "KOSPI",
     "currency": "KRW",
     "category": "플랫폼 / AI",
-    "updated_at": "2026-12-11 06:19:13",
+    "updated_at": "2026-12-12 06:17:39",
     "data_points": 245,
     "latest_date": "2026-12-11"
   },
@@ -15,7 +15,7 @@
     "prev_close": 164500.0,
     "diff": -5500.0,
     "change_pct": -3.34,
-    "volume": 602811,
+    "volume": 724942,
     "high_52w": 304000.0,
     "low_52w": 144900.0,
     "pred_7d_price": 157419.37,
@@ -24,7 +24,7 @@
     "pred_30d_pct": -1.63
   },
   "ai_analysis": {
-    "score": 55,
+    "score": 62,
     "signal": "HOLD",
     "signal_ko": "중립 / 관망",
     "confidence": 94,
@@ -32,7 +32,7 @@
       "trend": 2,
       "momentum": 25,
       "support": 15,
-      "volume": 13
+      "volume": 20
     },
     "key_takeaways": [
       "주가가 20일 이동평균선을 하회하며 단기 조정 국면에 진입했습니다.",
@@ -2442,7 +2442,7 @@
       "high": 161800.0,
       "low": 158600.0,
       "close": 159000.0,
-      "volume": 602811,
+      "volume": 724942,
       "sma5": 162280.0,
       "sma20": 163500.0,
       "sma60": 177931.67,
