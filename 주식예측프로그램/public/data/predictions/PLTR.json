@@ -6,8 +6,8 @@
     "market": "NYSE",
     "currency": "USD",
     "category": "AI 빅데이터",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 179.83,
     "diff": -3.94,
     "change_pct": -2.19,
-    "volume": 16872600,
+    "volume": 16933300,
     "high_52w": 212.94,
     "low_52w": 106.37,
     "pred_7d_price": 165.59,
@@ -2441,7 +2441,7 @@
       "high": 182.73,
       "low": 175.78,
       "close": 175.89,
-      "volume": 16872600,
+      "volume": 16933300,
       "sma5": 181.88,
       "sma20": 170.33,
       "sma60": 182.08,

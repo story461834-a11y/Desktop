@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "이커머스 / 클라우드",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 252.39,
     "diff": 0.89,
     "change_pct": 0.35,
-    "volume": 38298400,
+    "volume": 38395900,
     "high_52w": 287.2,
     "low_52w": 196.0,
     "pred_7d_price": 258.25,
@@ -2441,7 +2441,7 @@
       "high": 256.49,
       "low": 250.69,
       "close": 253.28,
-      "volume": 38298400,
+      "volume": 38395900,
       "sma5": 254.51,
       "sma20": 255.93,
       "sma60": 255.5,

@@ -6,8 +6,8 @@
     "market": "NYSE",
     "currency": "USD",
     "category": "시장 대표 ETF",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 705.29,
     "diff": -7.86,
     "change_pct": -1.11,
-    "volume": 51128800,
+    "volume": 51787600,
     "high_52w": 781.62,
     "low_52w": 629.28,
     "pred_7d_price": 696.0,
@@ -2441,7 +2441,7 @@
       "high": 711.64,
       "low": 697.33,
       "close": 697.43,
-      "volume": 51128800,
+      "volume": 51787600,
       "sma5": 711.07,
       "sma20": 722.45,
       "sma60": 750.88,

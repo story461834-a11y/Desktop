@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "대표 지수 ETF",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 640.57,
     "diff": -8.77,
     "change_pct": -1.37,
-    "volume": 38231400,
+    "volume": 38952900,
     "high_52w": 762.86,
     "low_52w": 555.6,
     "pred_7d_price": 613.18,
@@ -2439,7 +2439,7 @@
       "high": 650.16,
       "low": 631.74,
       "close": 631.8,
-      "volume": 38231400,
+      "volume": 38952900,
       "sma5": 641.68,
       "sma20": 648.96,
       "sma60": 695.64,

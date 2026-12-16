@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "엔터 / OTT",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 61.89,
     "diff": -2.48,
     "change_pct": -4.01,
-    "volume": 46961800,
+    "volume": 47027900,
     "high_52w": 108.95,
     "low_52w": 56.56,
     "pred_7d_price": 57.17,
@@ -2442,7 +2442,7 @@
       "high": 62.27,
       "low": 58.9,
       "close": 59.41,
-      "volume": 46961800,
+      "volume": 47027900,
       "sma5": 60.14,
       "sma20": 59.65,
       "sma60": 64.77,

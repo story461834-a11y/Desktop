@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "통신 / 반도체",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 350.8,
     "diff": -2.68,
     "change_pct": -0.76,
-    "volume": 36407100,
+    "volume": 36486300,
     "high_52w": 495.0,
     "low_52w": 278.0,
     "pred_7d_price": 343.98,
@@ -2442,7 +2442,7 @@
       "high": 366.17,
       "low": 348.07,
       "close": 348.12,
-      "volume": 36407100,
+      "volume": 36486300,
       "sma5": 330.0,
       "sma20": 326.8,
       "sma60": 337.72,

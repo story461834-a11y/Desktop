@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "가상자산 / 핀테크",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 97.53,
     "diff": -2.84,
     "change_pct": -2.91,
-    "volume": 6967000,
+    "volume": 7015600,
     "high_52w": 263.07,
     "low_52w": 90.32,
     "pred_7d_price": 70.16,
@@ -2439,7 +2439,7 @@
       "high": 99.61,
       "low": 94.0,
       "close": 94.69,
-      "volume": 6967000,
+      "volume": 7015600,
       "sma5": 99.77,
       "sma20": 104.29,
       "sma60": 147.05,

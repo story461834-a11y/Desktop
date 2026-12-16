@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "빅테크 / 모바일",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 338.65,
     "diff": -5.98,
     "change_pct": -1.77,
-    "volume": 46720200,
+    "volume": 46795800,
     "high_52w": 360.83,
     "low_52w": 243.42,
     "pred_7d_price": 337.58,
@@ -2441,7 +2441,7 @@
       "high": 340.46,
       "low": 331.28,
       "close": 332.67,
-      "volume": 46720200,
+      "volume": 46795800,
       "sma5": 343.81,
       "sma20": 349.18,
       "sma60": 344.25,

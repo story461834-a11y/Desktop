@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "CPU / GPU",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 420.28,
     "diff": -11.78,
     "change_pct": -2.8,
-    "volume": 22492400,
+    "volume": 22595600,
     "high_52w": 658.52,
     "low_52w": 188.22,
     "pred_7d_price": 370.78,
@@ -2439,7 +2439,7 @@
       "high": 438.98,
       "low": 407.78,
       "close": 408.5,
-      "volume": 22492400,
+      "volume": 22595600,
       "sma5": 418.61,
       "sma20": 448.06,
       "sma60": 525.83,

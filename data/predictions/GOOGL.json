@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "검색 / AI",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 268.85,
     "diff": -2.26,
     "change_pct": -0.84,
-    "volume": 33448600,
+    "volume": 33529600,
     "high_52w": 408.61,
     "low_52w": 262.07,
     "pred_7d_price": 254.81,
@@ -2439,7 +2439,7 @@
       "high": 275.28,
       "low": 266.57,
       "close": 266.59,
-      "volume": 33448600,
+      "volume": 33529600,
       "sma5": 274.9,
       "sma20": 280.98,
       "sma60": 310.27,

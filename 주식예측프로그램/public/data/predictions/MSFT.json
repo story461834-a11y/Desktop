@@ -6,8 +6,8 @@
     "market": "NASDAQ",
     "currency": "USD",
     "category": "클라우드 / AI",
-    "updated_at": "2026-12-15 10:28:43",
-    "data_points": 251,
+    "updated_at": "2026-12-16 06:16:07",
+    "data_points": 250,
     "latest_date": "2026-12-14"
   },
   "price_summary": {
@@ -15,7 +15,7 @@
     "prev_close": 439.91,
     "diff": -11.72,
     "change_pct": -2.66,
-    "volume": 27078700,
+    "volume": 27137700,
     "high_52w": 559.15,
     "low_52w": 349.2,
     "pred_7d_price": 435.87,
@@ -2442,7 +2442,7 @@
       "high": 443.05,
       "low": 427.95,
       "close": 428.19,
-      "volume": 27078700,
+      "volume": 27137700,
       "sma5": 448.89,
       "sma20": 477.31,
       "sma60": 508.97,
